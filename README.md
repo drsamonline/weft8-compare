@@ -2,6 +2,12 @@
 
 # Weft-8 beside x86 and ARM
 
+<!-- visual:start -->
+<p align="center">
+  <img src="assets/readme/card.svg" alt="weft8-compare — Weft-8 beside x86 and ARM — the same algorithm in three machines, so you can see which part is the computer." width="100%">
+</p>
+<!-- visual:end -->
+
 <!-- shot:start -->
 
 ![Screenshot](docs/shot.png)
@@ -68,7 +74,6 @@ The suite asserts that every Weft-8 listing assembles, halts, fits the 128-byte 
 expected register or memory value; that every job says what it is, what the machines share and what
 actually differs; and that **both illustration columns say they are illustrations** and contain real
 mnemonics rather than a comment pretending to be code.
-
 
 ## The Weft-8 family
 
