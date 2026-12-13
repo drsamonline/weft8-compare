@@ -4,7 +4,7 @@
 
 <!-- visual:start -->
 <p align="center">
-  <img src="assets/readme/card.svg" alt="weft8-compare — Weft-8 beside x86 and ARM — the same algorithm in three machines, so you can see which part is the computer." width="100%">
+  <img src="assets/readme/card.svg" alt="weft8-compare: Weft-8 beside x86 and ARM - the same algorithm in three machines, so you can see which part is the computer." width="100%">
 </p>
 <!-- visual:end -->
 
